@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+
+# Build
+dist
+dist-ssr
+
+# Local / cache
+*.local
+.vite
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor (optional — uncomment if you do not want to share)
+# .vscode/
